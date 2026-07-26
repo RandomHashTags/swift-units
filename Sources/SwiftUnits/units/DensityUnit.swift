@@ -1,41 +1,32 @@
-//
-//  DensityUnit.swift
-//  
-//
-//  Created by Evan Anderson on 4/26/23.
-//
 
-import Foundation
-import HugeNumbers
-
-public struct DensityUnit : Unit {
+public struct DensityUnit: Unit {
     public typealias TargetUnitType = DensityUnitType
-    
-    public var prefix:UnitPrefix
+
+    public var value:FloatType
+    public var prefix:MetricPrefix
     public var type:TargetUnitType
-    public var value:HugeFloat
     
-    public init(prefix: UnitPrefix, type: TargetUnitType, value: HugeFloat) {
+    public init(prefix: MetricPrefix, type: TargetUnitType, value: FloatType) {
         self.prefix = prefix
         self.type = type
         self.value = value
     }
-    
-    public func convert_value_to_unit(_ unit: TargetUnitType) -> HugeFloat {
+
+    public func convertValue(to unit: TargetUnitType) -> FloatType {
         switch type {
-            
-        case .kilogram_per_cubic_metre:
+
+        case .kilogramPerCubicMetre:
             switch unit {
-            case .kilogram_per_cubic_metre: return value
-            case .gram_per_cubic_centimetre: return value.move_decimal(-3)
+            case .kilogramPerCubicMetre: return value
+            case .gramPerCubicCentimetre: return value.move_decimal(-3)
             }
-            
-        case .gram_per_cubic_centimetre:
+
+        case .gramPerCubicCentimetre:
             switch unit {
-            case .kilogram_per_cubic_metre: return value.move_decimal(3)
-            case .gram_per_cubic_centimetre: return value
+            case .kilogramPerCubicMetre: return value.move_decimal(3)
+            case .gramPerCubicCentimetre: return value
             }
-            
+
         }
     }
 }
