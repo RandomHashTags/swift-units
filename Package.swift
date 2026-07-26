@@ -17,15 +17,9 @@ let package = Package(
             targets: ["SwiftUnits"]
         ),
     ],
-    dependencies: [
-        .package(url: "https://github.com/RandomHashTags/swift_huge-numbers.git", from: "1.1.1")
-    ],
     targets: [
         .target(
             name: "SwiftUnits",
-            dependencies: [
-                .product(name: "HugeNumbers", package: "swift_huge-numbers")
-            ],
             resources: [
                 .process("Resources")
             ]
