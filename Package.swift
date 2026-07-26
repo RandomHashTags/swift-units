@@ -1,5 +1,4 @@
-// swift-tools-version:5.7
-// The swift-tools-version declares the minimum version of Swift required to build this package.
+// swift-tools-version:6.1
 
 import PackageDescription
 
@@ -18,15 +17,9 @@ let package = Package(
             targets: ["SwiftUnits"]
         ),
     ],
-    dependencies: [
-        .package(url: "https://github.com/RandomHashTags/swift_huge-numbers.git", from: "1.1.0")
-    ],
     targets: [
         .target(
             name: "SwiftUnits",
-            dependencies: [
-                .product(name: "HugeNumbers", package: "swift_huge-numbers")
-            ],
             resources: [
                 .process("Resources")
             ]
