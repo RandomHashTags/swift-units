@@ -4,7 +4,7 @@ public enum ElectricChargeUnitType: UnitType {
     
     case coulomb
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .coulomb: return "C"
         }

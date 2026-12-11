@@ -4,7 +4,7 @@ public enum AccelerationUnitType: UnitType {
     
     case metresPerSecondPerSecond
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .metresPerSecondPerSecond: return "m/s2"
         }

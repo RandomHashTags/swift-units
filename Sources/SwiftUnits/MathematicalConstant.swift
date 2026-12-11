@@ -1,5 +1,5 @@
 
-public enum MathmaticalConstant {
+public enum MathematicalConstant {
     /*public static func speedOfLightInAVacuum() -> SpeedUnit {
         .init(type: .metrePerSecond, value: "299792458")
     }

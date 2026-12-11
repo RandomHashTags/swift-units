@@ -6,7 +6,7 @@ public enum ElectricPotentialUnitType: UnitType {
     case volt
     case statvolt
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .abvolt: return "abV"
         case .volt: return "V"

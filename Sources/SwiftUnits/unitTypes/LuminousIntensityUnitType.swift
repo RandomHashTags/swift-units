@@ -4,7 +4,7 @@ public enum LuminousIntensityUnitType: UnitType {
     
     case candela
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .candela: return "cd"
         }

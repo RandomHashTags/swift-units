@@ -2,17 +2,15 @@
 public protocol Unit: Comparable {
     associatedtype TargetUnitType:UnitType
     associatedtype FloatType:FloatPrecisionProtocol = Float
-    
+
     var prefix: MetricPrefix { get set }
     var type: TargetUnitType { get set }
     var value: FloatType { get set }
-    
+
     init(type: TargetUnitType, value: String)
     init(type: TargetUnitType, value: FloatType)
     init(prefix: MetricPrefix, type: TargetUnitType, value: String)
     init(prefix: MetricPrefix, type: TargetUnitType, value: FloatType)
-    
-    mutating func convert_to_unit(_ unit: TargetUnitType)
 
     func convertValue(to prefix: MetricPrefix, _ unit: TargetUnitType) -> FloatType
     func convertValue(to unit: TargetUnitType) -> FloatType
@@ -33,17 +31,13 @@ extension Unit {
         self.init(prefix: prefix, type: type, value: FloatType(value)!)
     }
     
-    public var symbol: String {
-        return prefix.symbol + type.symbol
+    public var siUnitSymbol: String {
+        return prefix.siUnitSymbol + type.siUnitSymbol
     }
     
     /*public var is_zero : Bool {
         return value.is_zero // TODO: fix
     }*/
-    
-    public mutating func convert_to_unit(_ unit: TargetUnitType) {
-        // TODO: finish
-    }
     
     public func convertValue(to prefix: MetricPrefix, _ unit: TargetUnitType) -> FloatType {
         return self.prefix.convert(to: prefix, value: convertValue(to: unit))

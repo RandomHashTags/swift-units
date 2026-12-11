@@ -5,7 +5,7 @@ public enum EnergyUnitType: UnitType {
     case electronvolt
     case joule
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .joule: return "J"
         case .electronvolt: return "eV"

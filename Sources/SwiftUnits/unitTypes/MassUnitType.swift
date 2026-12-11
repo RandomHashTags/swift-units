@@ -8,7 +8,7 @@ public enum MassUnitType: UnitType {
     case pound
     case tonne
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .dalton: return "Da"
         case .gram: return "g"

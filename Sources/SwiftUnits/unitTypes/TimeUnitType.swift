@@ -16,7 +16,7 @@ public enum TimeUnitType: UnitType {
     case century
     case millennium
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .second: return "s"
         case .minute: return "min"

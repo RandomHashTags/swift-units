@@ -6,7 +6,11 @@ public struct EnergyUnit: Unit {
     public var prefix:MetricPrefix
     public var type:TargetUnitType
 
-    public init(prefix: MetricPrefix, type: TargetUnitType, value: FloatType) {
+    public init(
+        prefix: MetricPrefix,
+        type: TargetUnitType,
+        value: FloatType
+    ) {
         self.prefix = prefix
         self.type = type
         self.value = value
@@ -35,7 +39,7 @@ public struct EnergyUnit: Unit {
         unitPrefix: MetricPrefix = .kilo,
         unitType: MassUnitType = .gram
     ) -> MassUnit {
-        let kilograms = convertValue(to: .joule) / MathmaticalConstant.speedOfLightInAVacuum().value
+        let kilograms = convertValue(to: .joule) / MathematicalConstant.speedOfLightInAVacuum().value
         let kilogramsMass = MassUnit(prefix: .kilo, type: .gram, value: kilograms)
         return kilogramsMass.convertTo(prefix: unitPrefix, unit: unitType)
     }*/

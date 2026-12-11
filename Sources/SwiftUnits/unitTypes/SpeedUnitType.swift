@@ -8,7 +8,7 @@ public enum SpeedUnitType: UnitType {
     case knot
     case footPerSecond
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .metrePerSecond: return "m/s"
         case .kilometrePerHour: return "km/h"

@@ -4,7 +4,7 @@ public enum ElectricResistanceUnitType: UnitType {
     
     case ohm
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .ohm: return "Ω"
         }

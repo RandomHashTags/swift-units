@@ -5,7 +5,7 @@ public enum SubstanceUnitType: UnitType {
     case elementaryEntities
     case mole
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .elementaryEntities: return "N"
         case .mole: return "mol"

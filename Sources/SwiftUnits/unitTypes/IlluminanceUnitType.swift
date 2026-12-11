@@ -6,7 +6,7 @@ public enum IlluminanceUnitType: UnitType {
     case phot
     case footCandle
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .lux: return "lx"
         case .phot: return "ph"

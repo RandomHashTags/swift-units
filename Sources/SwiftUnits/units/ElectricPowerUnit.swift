@@ -6,7 +6,11 @@ public struct ElectricPowerUnit: Unit {
     public var prefix:MetricPrefix
     public var type:TargetUnitType
 
-    public init(prefix: MetricPrefix, type: TargetUnitType, value: FloatType) {
+    public init(
+        prefix: MetricPrefix,
+        type: TargetUnitType,
+        value: FloatType
+    ) {
         self.prefix = prefix
         self.type = type
         self.value = value

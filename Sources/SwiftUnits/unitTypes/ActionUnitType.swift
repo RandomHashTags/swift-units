@@ -4,7 +4,7 @@ public enum ActionUnitType: UnitType {
     
     case jouleSecond
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .jouleSecond: return "J*s"
         }

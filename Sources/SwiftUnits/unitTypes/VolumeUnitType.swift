@@ -13,7 +13,7 @@ public enum VolumeUnitType: UnitType { // TODO: support
     case barrel // https://en.wikipedia.org/wiki/Barrel_(unit)#Oil_barrel
     case cubicMetre
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .cubicCentimetre: return "cm" + 3.asSuperscript
         case .cubicInch: return "in" + 3.asSuperscript

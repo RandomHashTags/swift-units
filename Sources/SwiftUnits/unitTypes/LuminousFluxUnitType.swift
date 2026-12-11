@@ -4,7 +4,7 @@ public enum LuminousFluxUnitType: UnitType {
     
     case lumen
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .lumen: return "lm"
         }

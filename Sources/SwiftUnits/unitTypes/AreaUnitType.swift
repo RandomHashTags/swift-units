@@ -9,7 +9,7 @@ public enum AreaUnitType: UnitType {
     case squareFoot
     case squareInch
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .squareMetre: return "m" + 2.asSuperscript
         case .squareMile: return "mi" + 2.asSuperscript

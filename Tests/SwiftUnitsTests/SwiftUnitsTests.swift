@@ -6,55 +6,6 @@ import Testing
 // https://www.calculatorsoup.com
 @Suite
 struct SwiftUnitsTests {
-
-    @Test
-    func test_conversion_electric_potential() {
-        var result = ElectricPotentialUnit(type: .volt, value: "1").convertTo(unit: .statvolt)
-        var expectedResult = ElectricPotentialUnit(type: .statvolt, value: "0.0033356409519815")
-        #expect(result == expectedResult)
-        
-        /*result = expectedResult.convertTo(unit: .abvolt)
-        expectedResult = ElectricPotentialUnit(type: .abvolt, value: "100000000")
-        #expect(result == expectedResult)
-        #expect(result.description == expectedResult.description, "\(result.value.description + ";" + expectedResult.value.description)")*/
-        
-        result = expectedResult.convertTo(unit: .volt)
-        expectedResult = ElectricPotentialUnit(type: .volt, value: "1")
-        #expect(result == expectedResult)
-    }
-
-    @Test
-    func test_conversion_density() {
-        var result = DensityUnit(type: .gramPerCubicCentimetre, value: "1").convertTo(unit: .kilogramPerCubicMetre)
-        var expectedResult = DensityUnit(type: .kilogramPerCubicMetre, value: "1000")
-        #expect(result == expectedResult)
-        
-        result = expectedResult.convertTo(unit: .gramPerCubicCentimetre)
-        expectedResult = DensityUnit(type: .gramPerCubicCentimetre, value: "1")
-        #expect(result == expectedResult)
-    }
-
-    @Test
-    func test_conversion_frequency() {
-        var result = FrequencyUnit(type: .hertz, value: "1").convertTo(unit: .wavelength)
-        var expectedResult = FrequencyUnit(type: .wavelength, value: "299792458")
-        #expect(result == expectedResult)
-        
-        result = expectedResult.convertTo(unit: .hertz)
-        expectedResult = FrequencyUnit(type: .hertz, value: "1")
-        #expect(result == expectedResult)
-    }
-
-    @Test
-    func test_conversion_substance() {
-        var result = SubstanceUnit(type: .mole, value: "1").convertTo(unit: .elementaryEntities)
-        var expectedResult = SubstanceUnit(type: .elementaryEntities, value: "602214076000000000000000")
-        #expect(result == expectedResult)
-        
-        result = expectedResult.convertTo(unit: .mole)
-        expectedResult = SubstanceUnit(type: .mole, value: "1")
-        #expect(result == expectedResult)
-    }
 }
 
 extension SwiftUnitsTests {

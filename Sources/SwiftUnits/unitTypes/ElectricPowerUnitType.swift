@@ -9,7 +9,7 @@ public enum ElectricPowerUnitType: UnitType {
     //case horsepower_metric
     case watt
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         //case .horsepower_boiler: return "hp(S)"
         //case .horsepower_hydraulic: return "hp(H)"

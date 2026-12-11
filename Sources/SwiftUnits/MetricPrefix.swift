@@ -1,5 +1,7 @@
 
-/// as defined at https://en.wikipedia.org/wiki/Metric_prefix
+/// A unit prefix that precedes a basic unit of measure to indicate a multiple or submultiple of the unit,
+/// as defined at https://en.wikipedia.org/wiki/Metric_prefix .
+/// 
 /// `rawValue` == base ten multiplier (10^x)
 public enum MetricPrefix: Int, Sendable {
     case quecto = -30
@@ -41,7 +43,7 @@ public enum MetricPrefix: Int, Sendable {
 
 // MARK: symbol
 extension MetricPrefix {
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .quecto: return "q"
         case .ronto: return "r"

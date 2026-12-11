@@ -5,7 +5,7 @@ public enum ElectricCurrentUnitType: UnitType {
     /// AKA an `amp`
     case ampere
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .ampere: return "A"
         }

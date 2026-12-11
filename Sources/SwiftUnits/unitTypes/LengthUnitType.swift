@@ -14,7 +14,7 @@ public enum LengthUnitType: UnitType {
     case metre
     
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .angstrom: return "Å"
         case .metre: return "m"

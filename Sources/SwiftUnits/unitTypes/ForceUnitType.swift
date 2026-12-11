@@ -4,7 +4,7 @@ public enum ForceUnitType: UnitType {
     
     case newton
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .newton: return "N"
         }

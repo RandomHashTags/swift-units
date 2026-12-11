@@ -5,7 +5,11 @@ extension Unit {
         let lhsType = left.type
         let lhsPrefix = left.prefix
         let rhsUpdated = right.convertTo(prefix: lhsPrefix, unit: lhsType)
-        return Self(prefix: lhsPrefix, type: lhsType, value: left.value + rhsUpdated.value)
+        return Self(
+            prefix: lhsPrefix,
+            type: lhsType,
+            value: left.value + rhsUpdated.value
+        )
     }
 
     public static func += (left: inout Self, right: Self) {

@@ -8,7 +8,7 @@ public enum TemperatureUnitType: UnitType {
     case kelvin
     case rankine
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .reaumur: return "Ré"
         case .celsius: return "C"

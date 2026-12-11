@@ -6,7 +6,7 @@ public enum PressureUnitType: UnitType {
     case poundPerSquareInch
     case standardAtmosphere
     
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .pascal: return "Pa"
         case .poundPerSquareInch: return "psi"

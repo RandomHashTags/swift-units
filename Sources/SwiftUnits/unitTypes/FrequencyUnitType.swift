@@ -7,7 +7,7 @@ public enum FrequencyUnitType: UnitType {
     
     case hertz
         
-    public var symbol: String {
+    public var siUnitSymbol: String {
         switch self {
         case .wavelength: return "m"
             
