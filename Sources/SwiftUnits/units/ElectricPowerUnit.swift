@@ -2,21 +2,21 @@
 public struct ElectricPowerUnit: Unit {
     public typealias TargetUnitType = ElectricPowerUnitType
 
-    public var value:FloatType
+    public var value:ValuePrecisionType
     public var prefix:MetricPrefix
     public var type:TargetUnitType
 
     public init(
         prefix: MetricPrefix,
         type: TargetUnitType,
-        value: FloatType
+        value: ValuePrecisionType
     ) {
         self.prefix = prefix
         self.type = type
         self.value = value
     }
 
-    public func convertValue(to unit: TargetUnitType) -> FloatType {
+    public func convertValue(to unit: TargetUnitType) -> ValuePrecisionType {
         switch type {
 
         case .watt:

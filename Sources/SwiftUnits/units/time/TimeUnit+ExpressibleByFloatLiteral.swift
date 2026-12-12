@@ -2,30 +2,30 @@
 /*
 extension ExpressibleByFloatLiteral {
     public func seconds() -> TimeUnit {
-        return to_unit(unit: .second)
+        return toUnit(unit: .second)
     }
     public func minutes() -> TimeUnit {
-        return to_unit(unit: .minute)
+        return toUnit(unit: .minute)
     }
     public func hours() -> TimeUnit {
-        return to_unit(unit: .hour)
+        return toUnit(unit: .hour)
     }
     public func days() -> TimeUnit {
-        return to_unit(unit: .day)
+        return toUnit(unit: .day)
     }
     public func weeks() -> TimeUnit {
-        return to_unit(unit: .week)
+        return toUnit(unit: .week)
     }
     public func years() -> TimeUnit {
-        return to_unit(unit: .year)
+        return toUnit(unit: .year)
     }
     public func decades() -> TimeUnit {
-        return to_unit(unit: .decade)
+        return toUnit(unit: .decade)
     }
     public func centuries() -> TimeUnit {
-        return to_unit(unit: .century)
+        return toUnit(unit: .century)
     }
     public func millennium() -> TimeUnit {
-        return to_unit(unit: .millennium)
+        return toUnit(unit: .millennium)
     }
 }*/

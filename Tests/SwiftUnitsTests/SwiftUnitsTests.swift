@@ -52,7 +52,7 @@ extension SwiftUnitsTests {
         #expect(result == expectedResult)
         
         result = TemperatureUnit(type: .fahrenheit, value: "32").convertTo(unit: .celsius)
-        expectedResult = TemperatureUnit(type: .celsius, value: TemperatureUnit.FloatType.zero)
+        expectedResult = TemperatureUnit(type: .celsius, value: TemperatureUnit.ValuePrecisionType.zero)
         #expect(result == expectedResult)
     }*/
 }

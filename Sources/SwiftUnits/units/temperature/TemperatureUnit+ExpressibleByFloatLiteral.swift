@@ -2,15 +2,15 @@
 /*
 extension ExpressibleByFloatLiteral {
     public func fahrenheit() -> TemperatureUnit {
-        return to_unit(unit: .fahrenheit)
+        return toUnit(unit: .fahrenheit)
     }
     public func celsius() -> TemperatureUnit {
-        return to_unit(unit: .celsius)
+        return toUnit(unit: .celsius)
     }
     public func kelvin() -> TemperatureUnit {
-        return to_unit(unit: .kelvin)
+        return toUnit(unit: .kelvin)
     }
     public func rankine() -> TemperatureUnit {
-        return to_unit(unit: .rankine)
+        return toUnit(unit: .rankine)
     }
 }*/

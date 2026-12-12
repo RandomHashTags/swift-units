@@ -18,7 +18,7 @@ public enum TemperatureUnitType: UnitType {
         }
     }
     
-    public func absoluteZero<F: FloatPrecisionProtocol>() -> F {
+    public func absoluteZero<F: UnitValuePrecisionProtocol>() -> F {
         switch self {
         case .reaumur: return F("-218.52")!
         case .celsius: return F("-273.15")!

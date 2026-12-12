@@ -50,12 +50,12 @@ extension Unit {
 }
 
 extension Unit {
-    public static func * (left: Self, right: FloatType) -> Self {
+    public static func * (left: Self, right: ValuePrecisionType) -> Self {
         var copy = left
         copy.value *= right
         return copy
     }
-    public static func * (left: FloatType, right: Self) -> Self {
+    public static func * (left: ValuePrecisionType, right: Self) -> Self {
         var copy = right
         copy.value *= left
         return copy
@@ -71,7 +71,7 @@ extension Unit {
 
 // MARK: Division
 extension Unit {
-    public static func / (left: Self, right: FloatType) -> Self {
+    public static func / (left: Self, right: ValuePrecisionType) -> Self {
         var copy = left
         copy.value = copy.value / right
         return copy

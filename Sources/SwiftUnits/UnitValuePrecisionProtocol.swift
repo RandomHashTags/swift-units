@@ -7,7 +7,7 @@ import FoundationEssentials
 import Foundation
 #endif
 
-public protocol FloatPrecisionProtocol: Sendable, Comparable {
+public protocol UnitValuePrecisionProtocol: Sendable, Comparable {
     static var zero: Self { get }
 
     init?(_ string: some StringProtocol)
@@ -30,7 +30,7 @@ public protocol FloatPrecisionProtocol: Sendable, Comparable {
     static func /= (lhs: inout Self, rhs: Self)
 }
 
-extension Float: FloatPrecisionProtocol {
+extension Float: UnitValuePrecisionProtocol {
     public func move_decimal(_ amount: Int) -> Self {
         return self * Self(pow(10, Double(amount)))
     }

@@ -1,99 +1,99 @@
 
 // MARK: Convenience conversions
-public extension ExpressibleByIntegerLiteral {
-    func to_unit<T: Unit>(prefix: MetricPrefix = .normal, unit: T.TargetUnitType) -> T {
+extension ExpressibleByIntegerLiteral {
+    public func toUnit<T: Unit>(prefix: MetricPrefix = .normal, unit: T.TargetUnitType) -> T {
         return T.init(prefix: prefix, type: unit, value: "\(self)")
     }
 }
-public extension ExpressibleByFloatLiteral {
-    func to_unit<T: Unit>(prefix: MetricPrefix = .normal, unit: T.TargetUnitType) -> T {
+extension ExpressibleByFloatLiteral {
+    public func toUnit<T: Unit>(prefix: MetricPrefix = .normal, unit: T.TargetUnitType) -> T {
         return T.init(prefix: prefix, type: unit, value: "\(self)")
     }
 }
 
 // MARK: ExpressibleByIntegerLiteral
-public extension ExpressibleByIntegerLiteral {
+extension ExpressibleByIntegerLiteral {
     // MARK: AccelerationUnit
-    func metres_per_second_squared() -> AccelerationUnit {
-        return to_unit(unit: .metresPerSecondPerSecond)
+    public func metresPerSecondSquared() -> AccelerationUnit {
+        return toUnit(unit: .metresPerSecondPerSecond)
     }
     
     // MARK: ActionUnit
-    func joule_seconds() -> ActionUnit {
-        return to_unit(unit: .jouleSecond)
+    public func jouleSeconds() -> ActionUnit {
+        return toUnit(unit: .jouleSecond)
     }
     
     // MARK: DensityUnit
-    func kilograms_per_cubic_metre() -> DensityUnit {
-        return to_unit(unit: .kilogramPerCubicMetre)
+    public func kilogramsPerCubicMetre() -> DensityUnit {
+        return toUnit(unit: .kilogramPerCubicMetre)
     }
-    func grams_per_cubmic_centimetre() -> DensityUnit {
-        return to_unit(unit: .gramPerCubicCentimetre)
+    public func gramsPerCubmicCentimetre() -> DensityUnit {
+        return toUnit(unit: .gramPerCubicCentimetre)
     }
     
     // MARK: ElectricChargeUnit
-    func coulombs() -> ElectricChargeUnit {
-        return to_unit(unit: .coulomb)
+    public func coulombs() -> ElectricChargeUnit {
+        return toUnit(unit: .coulomb)
     }
     
     // MARK: ForceUnit
-    func newtons() -> ForceUnit {
-        return to_unit(unit: .newton)
+    public func newtons() -> ForceUnit {
+        return toUnit(unit: .newton)
     }
 }
 
 // MARK: ExpressibleByFloatLiteral
-public extension ExpressibleByFloatLiteral {
+extension ExpressibleByFloatLiteral {
     // MARK: AccelerationUnit
-    func metres_per_second_squared() -> AccelerationUnit {
-        return to_unit(unit: .metresPerSecondPerSecond)
+    public func metresPerSecondSquared() -> AccelerationUnit {
+        return toUnit(unit: .metresPerSecondPerSecond)
     }
     
     // MARK: ActionUnit
-    func joule_seconds() -> ActionUnit {
-        return to_unit(unit: .jouleSecond)
+    public func jouleSeconds() -> ActionUnit {
+        return toUnit(unit: .jouleSecond)
     }
     
     // MARK: DensityUnit
-    func kilograms_per_cubic_metre() -> DensityUnit {
-        return to_unit(unit: .kilogramPerCubicMetre)
+    public func kilogramsPerCubicMetre() -> DensityUnit {
+        return toUnit(unit: .kilogramPerCubicMetre)
     }
-    func grams_per_cubmic_centimetre() -> DensityUnit {
-        return to_unit(unit: .gramPerCubicCentimetre)
+    public func gramsPerCubmicCentimetre() -> DensityUnit {
+        return toUnit(unit: .gramPerCubicCentimetre)
     }
     
     // MARK: ElectricChargeUnit
-    func coulombs() -> ElectricChargeUnit {
-        return to_unit(unit: .coulomb)
+    public func coulombs() -> ElectricChargeUnit {
+        return toUnit(unit: .coulomb)
     }
     
     // MARK: EnergyUnit
-    func electronvolts() -> EnergyUnit {
-        return to_unit(unit: .electronvolt)
+    public func electronvolts() -> EnergyUnit {
+        return toUnit(unit: .electronvolt)
     }
-    func joules() -> EnergyUnit {
-        return to_unit(unit: .joule)
+    public func joules() -> EnergyUnit {
+        return toUnit(unit: .joule)
     }
-    func kilojoules() -> EnergyUnit {
-        return to_unit(prefix: .kilo, unit: .joule)
+    public func kilojoules() -> EnergyUnit {
+        return toUnit(prefix: .kilo, unit: .joule)
     }
     
     // MARK: ForceUnit
-    func newtons() -> ForceUnit {
-        return to_unit(unit: ForceUnitType.newton)
+    public func newtons() -> ForceUnit {
+        return toUnit(unit: .newton)
     }
     
     // MARK: FrequencyUnit
-    func wavelength() -> FrequencyUnit {
-        return to_unit(unit: .wavelength)
+    public func wavelength() -> FrequencyUnit {
+        return toUnit(unit: .wavelength)
     }
-    func hertz() -> FrequencyUnit {
-        return to_unit(unit: .hertz)
+    public func hertz() -> FrequencyUnit {
+        return toUnit(unit: .hertz)
     }
-    func megahertz() -> FrequencyUnit {
-        return to_unit(prefix: .mega, unit: .hertz)
+    public func megahertz() -> FrequencyUnit {
+        return toUnit(prefix: .mega, unit: .hertz)
     }
-    func gigahertz() -> FrequencyUnit {
-        return to_unit(prefix: .giga, unit: .hertz)
+    public func gigahertz() -> FrequencyUnit {
+        return toUnit(prefix: .giga, unit: .hertz)
     }
 }

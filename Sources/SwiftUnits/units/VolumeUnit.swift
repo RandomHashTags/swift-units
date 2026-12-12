@@ -13,7 +13,7 @@ public struct VolumeUnit: Unit { // TODO: Support
         self.value = value
     }
 
-    public func convert_value_to_unit(_ unit: TargetUnitType) -> HugeFloat {
+    public func convert_value_toUnit(_ unit: TargetUnitType) -> HugeFloat {
         return value // TODO: fix (not exact conversions)
 
         switch type {

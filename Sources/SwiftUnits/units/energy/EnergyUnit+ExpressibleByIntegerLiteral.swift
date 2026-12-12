@@ -1,12 +1,12 @@
 
 extension ExpressibleByIntegerLiteral {
     public func electronvolts() -> EnergyUnit {
-        return to_unit(unit: .electronvolt)
+        return toUnit(unit: .electronvolt)
     }
     public func joules() -> EnergyUnit {
-        return to_unit(unit: .joule)
+        return toUnit(unit: .joule)
     }
     public func kilojoules() -> EnergyUnit {
-        return to_unit(prefix: .kilo, unit: .joule)
+        return toUnit(prefix: .kilo, unit: .joule)
     }
 }

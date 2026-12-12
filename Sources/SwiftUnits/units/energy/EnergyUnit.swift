@@ -2,32 +2,32 @@
 public struct EnergyUnit: Unit {
     public typealias TargetUnitType = EnergyUnitType
 
-    public var value:FloatType
+    public var value:ValuePrecisionType
     public var prefix:MetricPrefix
     public var type:TargetUnitType
 
     public init(
         prefix: MetricPrefix,
         type: TargetUnitType,
-        value: FloatType
+        value: ValuePrecisionType
     ) {
         self.prefix = prefix
         self.type = type
         self.value = value
     }
 
-    public func convertValue(to unit: TargetUnitType) -> FloatType {
+    public func convertValue(to unit: TargetUnitType) -> ValuePrecisionType {
         switch type {
 
         case .joule:
             switch unit {
             case .joule: return value
-            case .electronvolt: return value * FloatType("6241509343260179456")!
+            case .electronvolt: return value * ValuePrecisionType("6241509343260179456")!
             }
 
         case .electronvolt:
             switch unit {
-            case .joule: return value / FloatType("6241509343260179456")!
+            case .joule: return value / ValuePrecisionType("6241509343260179456")!
             case .electronvolt: return value
             }
         }

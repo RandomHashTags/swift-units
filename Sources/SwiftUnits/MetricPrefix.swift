@@ -32,7 +32,7 @@ public enum MetricPrefix: Int, Sendable {
     case ronna = 27
     case quetta = 30
     
-    public func convert<F: FloatPrecisionProtocol>(
+    public func convert<F: UnitValuePrecisionProtocol>(
         to prefix: MetricPrefix,
         value: F
     ) -> F {
